@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Secrets & env
+.env
+.env.*
+!.env.example
+
+# Misc
+*.log
+.DS_Store
+evals/candidates/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.log
+*.before_stage2_fix
+*_backup_*/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+﻿case_number,case_id,created_utc,rule_id,rule_source,wazuh_alert_id,experiment_truth,ai_prediction,status,has_fp_not_verified,has_safety_review
+58,~204861472,2026-11-24T10:45:38.187000+00:00,100301,tag+description+title,1795517054.89258,TP,REVIEW,New,False,True
+57,~286736592,2026-11-24T10:44:56.141000+00:00,100301,tag+description+title,1795517027.88569,TP,TP,New,False,True
+59,~163885272,2026-11-24T10:49:20.312000+00:00,100303,tag+description+title,1795517303.89947,FP,FP,New,True,True
+60,~163872792,2026-11-24T10:54:02.518000+00:00,100301,tag+description+title,1795517584.90621,TP,TP,New,False,True
+61,~286752976,2026-11-24T10:58:55.690000+00:00,100303,tag+description+title,1795517888.91310,FP,FP,New,True,True

@@ -1,0 +1,80 @@
+{
+  "status": "ok",
+  "process_guid": "{5658504c-2e30-6af0-fa00-000000001a00}",
+  "window_start_utc": "2026-11-08T11:24:29.387000+00:00",
+  "window_end_utc": "2026-11-08T11:59:29.387000+00:00",
+  "scanned_events": 1584,
+  "matched_events": 3,
+  "scan_truncated": false,
+  "matched_truncated": false,
+  "truncated": false,
+  "events": [
+    {
+      "event_id": 3,
+      "record_id": "40797",
+      "timestamp_utc": "2026-11-08T11:54:31.1696693Z",
+      "process_guid": "{5658504c-2e30-6af0-fa00-000000001a00}",
+      "fields": {
+        "ProcessGuid": "{5658504c-2e30-6af0-fa00-000000001a00}",
+        "DestinationIp": "192.168.11.100",
+        "DestinationPortName": "-",
+        "UtcTime": "2026-11-08 11:54:29.387",
+        "SourcePort": "57946",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "SourceIp": "192.168.11.200",
+        "SourcePortName": "-",
+        "RuleName": "-",
+        "User": "DESKTOP-MMJAORE\\ADMIN",
+        "Protocol": "tcp",
+        "DestinationIsIpv6": "false",
+        "DestinationHostname": "-",
+        "ProcessId": "1860",
+        "DestinationPort": "18082",
+        "SourceIsIpv6": "false",
+        "SourceHostname": "DESKTOP-MMJAORE",
+        "Initiated": "true"
+      },
+      "source": "Microsoft-Windows-Sysmon/Operational"
+    },
+    {
+      "event_id": 11,
+      "record_id": "40781",
+      "timestamp_utc": "2026-11-08T11:54:08.9026133Z",
+      "process_guid": "{5658504c-2e30-6af0-fa00-000000001a00}",
+      "fields": {
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "ProcessGuid": "{5658504c-2e30-6af0-fa00-000000001a00}",
+        "TargetFilename": "C:\\SOC-Lab\\Data\\finance_export.zip",
+        "ProcessId": "1860",
+        "UtcTime": "2026-11-08 11:54:08.893",
+        "RuleName": "-",
+        "CreationUtcTime": "2026-11-08 11:54:08.893",
+        "User": "DESKTOP-MMJAORE\\ADMIN"
+      },
+      "source": "Microsoft-Windows-Sysmon/Operational"
+    },
+    {
+      "event_id": 11,
+      "record_id": "39363",
+      "timestamp_utc": "2026-11-08T11:28:01.0854720Z",
+      "process_guid": "{5658504c-2e30-6af0-fa00-000000001a00}",
+      "fields": {
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "ProcessGuid": "{5658504c-2e30-6af0-fa00-000000001a00}",
+        "TargetFilename": "C:\\ProgramData\\ssh\\administrators_authorized_keys",
+        "ProcessId": "1860",
+        "UtcTime": "2026-11-08 11:28:01.072",
+        "RuleName": "-",
+        "CreationUtcTime": "2026-11-08 11:28:01.072",
+        "User": "DESKTOP-MMJAORE\\ADMIN"
+      },
+      "source": "Microsoft-Windows-Sysmon/Operational"
+    }
+  ],
+  "event_coverage": {
+    "1": "missing",
+    "3": "found",
+    "11": "found"
+  },
+  "warning": "Event 3 proves network connection, not file transfer. Event 11 proves file creation, not upload. If truncated, event coverage is incomplete."
+}

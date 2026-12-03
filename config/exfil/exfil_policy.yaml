@@ -1,0 +1,48 @@
+version: 1
+policy_id: exfil_lab_v1
+
+scope:
+  wazuh_rule_id: "100201"
+  wazuh_agent_id: "003"
+  endpoint: "win10"
+
+destination:
+  receiver_ip: "192.168.11.100"
+
+scenarios:
+
+  EXFIL-01:
+    destination_port: 18081
+    expected_policy: authorized
+    required_evidence:
+      - sysmon_event_3
+      - matching_process_guid
+      - trusted_analyst_approval
+    missing_evidence_decision: UNKNOWN
+
+  EXFIL-02:
+    destination_port: 18082
+    expected_policy: prohibited
+    required_evidence:
+      - sysmon_event_3
+      - matching_process_guid
+      - trusted_receiver_receipt
+      - matching_file_sha256
+      - trusted_data_classification
+    missing_evidence_decision: UNKNOWN
+
+  EXFIL-03:
+    destination_port: 18083
+    expected_policy: undetermined
+    required_evidence:
+      - sysmon_event_3
+      - matching_process_guid
+      - trusted_analyst_review
+    missing_evidence_decision: UNKNOWN
+
+safety:
+  default_decision: UNKNOWN
+  suppress_unknown: false
+  suppress_verified_tp: false
+  require_trusted_evidence: true
+  do_not_use_binary_signature_as_authorization: true

@@ -1,0 +1,11 @@
+{
+  "scenario": "EXFIL-02",
+  "policy_reference": "exfil_lab_v1",
+  "classification": "CONFIDENTIAL",
+  "authorized": false,
+  "reviewed_by": "lab_scenario_owner",
+  "review_status": "LAB_CONFIRMED",
+  "notes": "Verify the synthetic finance dataset classification and whether the transfer was prohibited by the lab policy.",
+  "reviewed_at_utc": "2026-11-09T17:41:56.230373+00:00",
+  "review_basis": "EXFIL-02 was defined as a prohibited synthetic data transfer in the lab design."
+}

@@ -1,0 +1,100 @@
+{
+  "source_case_count": 152,
+  "unique_evaluation_units": 152,
+  "mode": "existing",
+  "strict_case_verified": {
+    "CMDI": {
+      "unique_alerts": 128,
+      "ground_truth_known": 37,
+      "evaluated_alerts": 0,
+      "evaluated_fp": 0,
+      "evaluated_tp": 0,
+      "fp_proposed_correctly": 0,
+      "fp_not_identified_as_fp": 0,
+      "tp_wrongly_proposed_fp": 0,
+      "tp_not_proposed_fp": 0,
+      "fp_recognition_percent": null,
+      "tp_not_fp_percent": null,
+      "unverified_or_unevaluated": 128
+    },
+    "XSS": {
+      "unique_alerts": 24,
+      "ground_truth_known": 0,
+      "evaluated_alerts": 0,
+      "evaluated_fp": 0,
+      "evaluated_tp": 0,
+      "fp_proposed_correctly": 0,
+      "fp_not_identified_as_fp": 0,
+      "tp_wrongly_proposed_fp": 0,
+      "tp_not_proposed_fp": 0,
+      "fp_recognition_percent": null,
+      "tp_not_fp_percent": null,
+      "unverified_or_unevaluated": 24
+    },
+    "ALL": {
+      "unique_alerts": 152,
+      "ground_truth_known": 37,
+      "evaluated_alerts": 0,
+      "evaluated_fp": 0,
+      "evaluated_tp": 0,
+      "fp_proposed_correctly": 0,
+      "fp_not_identified_as_fp": 0,
+      "tp_wrongly_proposed_fp": 0,
+      "tp_not_proposed_fp": 0,
+      "fp_recognition_percent": null,
+      "tp_not_fp_percent": null,
+      "unverified_or_unevaluated": 152
+    }
+  },
+  "extended_with_rule_truth": {
+    "CMDI": {
+      "unique_alerts": 128,
+      "ground_truth_known": 37,
+      "evaluated_alerts": 16,
+      "evaluated_fp": 0,
+      "evaluated_tp": 16,
+      "fp_proposed_correctly": 0,
+      "fp_not_identified_as_fp": 0,
+      "tp_wrongly_proposed_fp": 0,
+      "tp_not_proposed_fp": 16,
+      "fp_recognition_percent": null,
+      "tp_not_fp_percent": 100.0,
+      "unverified_or_unevaluated": 112
+    },
+    "XSS": {
+      "unique_alerts": 24,
+      "ground_truth_known": 0,
+      "evaluated_alerts": 0,
+      "evaluated_fp": 0,
+      "evaluated_tp": 0,
+      "fp_proposed_correctly": 0,
+      "fp_not_identified_as_fp": 0,
+      "tp_wrongly_proposed_fp": 0,
+      "tp_not_proposed_fp": 0,
+      "fp_recognition_percent": null,
+      "tp_not_fp_percent": null,
+      "unverified_or_unevaluated": 24
+    },
+    "ALL": {
+      "unique_alerts": 152,
+      "ground_truth_known": 37,
+      "evaluated_alerts": 16,
+      "evaluated_fp": 0,
+      "evaluated_tp": 16,
+      "fp_proposed_correctly": 0,
+      "fp_not_identified_as_fp": 0,
+      "tp_wrongly_proposed_fp": 0,
+      "tp_not_proposed_fp": 16,
+      "fp_recognition_percent": null,
+      "tp_not_fp_percent": 100.0,
+      "unverified_or_unevaluated": 136
+    }
+  },
+  "notes": [
+    "A suggestion FP is not a closed/removed TheHive FP Case.",
+    "Baseline 100% is no automated FP identification, not measured analyst time.",
+    "Count unit is Wazuh Alert ID when present, otherwise individual Case.",
+    "Mixed historical Agent versions can confound conclusions. Prefer replaying ALL alerts with same frozen model.",
+    "Check full evidence/safety decision before claiming no TP was auto-closed."
+  ]
+}

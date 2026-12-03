@@ -1,0 +1,77 @@
+{
+  "case_count_accessible": 137,
+  "case_count_selected": 137,
+  "excluded": {},
+  "by_scenario": {
+    "XSS": {
+      "baseline_cases": 25,
+      "agent_cases": 24,
+      "baseline_labeled": 21,
+      "agent_labeled": 24,
+      "baseline_fp": 11,
+      "baseline_tp": 10,
+      "agent_fp": 10,
+      "agent_tp": 14,
+      "agent_fp_correct": 9,
+      "agent_fp_review": 1,
+      "agent_fp_unflagged": 1,
+      "agent_tp_proposed_fp": 2,
+      "agent_tp_not_proposed_fp": 12,
+      "agent_tp_review": 10,
+      "agent_tp_proposed_tp": 2,
+      "agent_unknown_truth": 0,
+      "baseline_unknown_truth": 4,
+      "agent_conflicting_ai": 0,
+      "agent_no_ai_tag": 0
+    },
+    "CMDI": {
+      "baseline_cases": 53,
+      "agent_cases": 35,
+      "baseline_labeled": 23,
+      "agent_labeled": 9,
+      "baseline_fp": 0,
+      "baseline_tp": 23,
+      "agent_fp": 0,
+      "agent_tp": 9,
+      "agent_fp_correct": 0,
+      "agent_fp_review": 0,
+      "agent_fp_unflagged": 0,
+      "agent_tp_proposed_fp": 0,
+      "agent_tp_not_proposed_fp": 9,
+      "agent_tp_review": 0,
+      "agent_tp_proposed_tp": 9,
+      "agent_unknown_truth": 26,
+      "baseline_unknown_truth": 30,
+      "agent_conflicting_ai": 0,
+      "agent_no_ai_tag": 2
+    },
+    "ALL": {
+      "baseline_cases": 78,
+      "agent_cases": 59,
+      "baseline_labeled": 44,
+      "agent_labeled": 33,
+      "baseline_fp": 11,
+      "baseline_tp": 33,
+      "agent_fp": 10,
+      "agent_tp": 23,
+      "agent_fp_correct": 9,
+      "agent_fp_review": 1,
+      "agent_fp_unflagged": 1,
+      "agent_tp_proposed_fp": 2,
+      "agent_tp_not_proposed_fp": 21,
+      "agent_tp_review": 10,
+      "agent_tp_proposed_tp": 11,
+      "agent_unknown_truth": 26,
+      "baseline_unknown_truth": 34,
+      "agent_conflicting_ai": 0,
+      "agent_no_ai_tag": 2
+    }
+  },
+  "duplicate_alert_ids": {
+    "('BASELINE', '1795542259.103050')": [
+      "63",
+      "67"
+    ]
+  },
+  "disclaimer": "AI FP suggestion is NOT actual TheHive Case reduction; all cases retained for analysts."
+}

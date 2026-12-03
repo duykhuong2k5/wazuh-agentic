@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "wazuh_alert_id": "1795336268.76530",
+  "agent_id": "006",
+  "correlation": {
+    "event_time": "2026-11-22T08:31:07.923Z",
+    "route": "/search",
+    "payload_sha256": "bf5033d86d2b41e5e704a3d9348678fa0695d3424263720caf376506159dfb02",
+    "request_match_count": 1
+  },
+  "browser_observation": {
+    "event_type": "browser_verification",
+    "verified_at": "2026-11-22T08:31:08.952892+00:00",
+    "target_path": "/search",
+    "payload_sha256": "bf5033d86d2b41e5e704a3d9348678fa0695d3424263720caf376506159dfb02",
+    "http_status": 200,
+    "dialogs_observed": [],
+    "page_errors": [],
+    "blocked_external_requests": [],
+    "javascript_dialog_observed": false,
+    "conclusion": "EXECUTION_NOT_ESTABLISHED"
+  },
+  "provenance": "operator_imported_playwright_lab",
+  "trust_status": "PENDING_INDEPENDENT_VALIDATION",
+  "automatic_fp_approval": false
+}

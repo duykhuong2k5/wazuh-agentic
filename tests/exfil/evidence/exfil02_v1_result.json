@@ -1,0 +1,14 @@
+{
+  "case_id": "offline-exfil02-sysmon-40797",
+  "evaluation_mode": "OFFLINE_LAB",
+  "technical_evidence": "CORROBORATED",
+  "receiver_sysmon_delta_seconds": 0.788485,
+  "policy_review_status": "LAB_CONFIRMED",
+  "wvsc_result": {
+    "decision": "VERIFIED_TP",
+    "scenario": "EXFIL-02",
+    "reason": "Matching Sysmon event, receiver receipt, hash and policy violation",
+    "suppress_alert": false
+  },
+  "warning": "Offline result; evidence-source authentication is not implemented for live operation."
+}
